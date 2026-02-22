@@ -172,7 +172,7 @@ METRICS_DB_NAME=gatekeeper_metrics
 
 
 
-- [WALKTHROUGH.md](WALKTHROUGH.md) - Project walkthrough for presentation
+- [WALKTHROUGH.md](WALKTHROUGH.md) - Project walkthrough 
 
 
 
