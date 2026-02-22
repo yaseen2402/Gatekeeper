@@ -170,58 +170,9 @@ CONFIG_DB_NAME=gatekeeper_config
 METRICS_DB_NAME=gatekeeper_metrics
 ```
 
-## Testing
 
-```bash
-# Run all tests
-pytest
 
-# Run with coverage
-pytest --cov=app tests/
+- [WALKTHROUGH.md](WALKTHROUGH.md) - Project walkthrough for presentation
 
-# Run specific test file
-pytest tests/test_rate_limiter.py
-```
 
-## Production Considerations
-
-### Security
-- Use HTTPS in production
-- Rotate API keys regularly
-- Implement key expiration
-- Add IP whitelisting for sensitive endpoints
-- Enable Redis authentication
-
-### Scalability
-- Deploy Redis in cluster mode for high availability
-- Use read replicas for PostgreSQL
-- Implement connection pooling
-- Add caching layer for frequently accessed data
-- Consider horizontal scaling with load balancer
-
-### Monitoring
-- Set up application logging aggregation
-- Monitor Redis memory usage
-- Track database query performance
-- Set up alerts for rate limit violations
-- Monitor API response times
-
-## Known Limitations
-
-- Rate limits reset independently per window (no token bucket)
-- Alert engine runs in-process (not distributed)
-- No built-in API key rotation mechanism
-- Frontend polling for updates (no WebSocket support)
-- Single Redis instance (no clustering in default setup)
-
-## Documentation
-
-- [TECHNICAL_DECISIONS.md](TECHNICAL_DECISIONS.md) - Detailed architecture decisions
-- [WALKTHROUGH_GUIDE.md](WALKTHROUGH_GUIDE.md) - Project walkthrough for presentation
-- [API_USAGE.md](API_USAGE.md) - Complete API reference
-- [QUICKSTART.md](QUICKSTART.md) - 5-minute setup guide
-
-## License
-
-MIT
 
