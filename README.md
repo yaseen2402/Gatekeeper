@@ -1,4 +1,4 @@
-# API Rate Limiter & Usage Analytics Dashboard
+# Gatekeeper
 
 Production-ready API gateway with multi-window rate limiting, usage analytics, and real-time monitoring. Built with Flask and React.
 
